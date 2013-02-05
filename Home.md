@@ -34,3 +34,4 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 * [API Design](http://lists.freedesktop.org/archives/harfbuzz/2009-August/000359.html)
 * http://cairographics.org/ http://cairographics.org/FAQ/#using_pango
 * http://www.pango.org/ http://developer.gnome.org/pango/stable/
+* [notes about text processing in Mapnik](http://mapnik.org/news/2012/07/02/gsoc2012-status3/)
