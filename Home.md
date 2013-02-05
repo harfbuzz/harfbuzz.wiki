@@ -24,3 +24,7 @@ The [old HarfBuzz tree](http://cgit.freedesktop.org/harfbuzz.old/), derived from
 ## State of Text Rendering
 
 To get a better idea of where HarfBuzz stands in the text rendering stack read Behdad Esfahbod's [State of Text Rendering](http://behdad.org/text/).
+
+## Documentation To Do List
+
+* [ICU - International Components for Unicode](http://site.icu-project.org/)
