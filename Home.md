@@ -36,3 +36,4 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 * http://www.pango.org/ http://developer.gnome.org/pango/stable/
 * [notes about text processing in Mapnik](http://mapnik.org/news/2012/07/02/gsoc2012-status3/)
 * mailing list thread subject: [HarfBuzz] Intro to HarfBuzz
+* http://www.microsoft.com/typography/AboutFontsOverview.mspx
