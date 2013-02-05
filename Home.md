@@ -32,3 +32,5 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 * https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/
 * https://github.com/lxnt/ex-sdl-freetype-harfbuzz https://github.com/acarrico/ex-sdl-freetype-harfbuzz
 * [API Design](http://lists.freedesktop.org/archives/harfbuzz/2009-August/000359.html)
+* http://cairographics.org/ http://cairographics.org/FAQ/#using_pango
+* 
