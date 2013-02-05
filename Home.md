@@ -10,6 +10,7 @@ Welcome to the harfbuzz wiki!
 * Some of the developers frequent the #harfbuzz channel on the [freenode IRC server](http://freenode.net/).
 * To report bugs or submit patches, you can either use [bugzilla](https://bugs.freedesktop.org/enter_bug.cgi?product=HarfBuzz), or the mailing list. Bugzilla is preferred, since we can track the issue until it's fixed.
 * [License information](https://github.com/behdad/harfbuzz/blob/master/COPYING).
+* [Hackfests](http://www.freedesktop.org/wiki/Software/HarfBuzz/Hackfests).
 * Documentation is currently in the [github wiki](https://github.com/behdad/harfbuzz/wiki/Home/). Please contribute!
 
 ## History
