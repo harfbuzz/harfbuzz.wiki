@@ -2,6 +2,8 @@ Welcome to the harfbuzz wiki!
 
 # HarfBuzz is a text shaping library.
 
+![HarfBuzz](http://www.freedesktop.org/wiki/Software/HarfBuzz?action=AttachFile&do=get&target=HarfBuzz.png)
+
 ## Community and Development.
 * [Homepage](http://harfbuzz.org](http://harfbuzz.org/)
 * [Download](http://www.freedesktop.org/software/harfbuzz/release/). The API is not expected to change incompatibly, but we cannot guarantee that until HarfBuzz 1.0.0 is released.
