@@ -30,7 +30,10 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 ## User Examples
 
 * https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/
+
 * https://github.com/lxnt/ex-sdl-freetype-harfbuzz NOTE: due to API change, use https://github.com/acarrico/ex-sdl-freetype-harfbuzz until the pending pull request is applied upstream.
+
+* Look in the HarfBuzz [util](https://github.com/behdad/harfbuzz/tree/master/util) directory for the source code of the hb-shape, and hb-view utilities.
 
 ## User Reference
 
