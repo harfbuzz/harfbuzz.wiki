@@ -29,7 +29,7 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 
 ## User Examples
 
-* https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/
+* Akita Noek's [example code](https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/) which uses SDL, cairo, freetype, and harfbuzz to do ttf/otf text layout and rendering.
 
 * https://github.com/lxnt/ex-sdl-freetype-harfbuzz NOTE: due to API change, use https://github.com/acarrico/ex-sdl-freetype-harfbuzz until the pending pull request is applied upstream.
 
