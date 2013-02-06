@@ -4,7 +4,7 @@ Welcome to the harfbuzz wiki!
 
 ![HarfBuzz](http://www.freedesktop.org/wiki/Software/HarfBuzz?action=AttachFile&do=get&target=HarfBuzz.png)
 
-## Community and Development.
+## Community and Development
 * [Homepage](http://harfbuzz.org](http://harfbuzz.org/)
 * [Download](http://www.freedesktop.org/software/harfbuzz/release/). The API is not expected to change incompatibly, but we cannot guarantee that until HarfBuzz 1.0.0 is released.
 * [Canonical source code repository](http://cgit.freedesktop.org/harfbuzz/). Also available at [github](https://github.com/behdad/harfbuzz).
@@ -29,9 +29,7 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 
 ## User Examples
 
-* 
-
-Akita Noek's [example code](https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/) which uses SDL, cairo, freetype, and harfbuzz to do ttf/otf text layout and rendering.
+* Akita Noek's [example code](https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/) which uses SDL, cairo, freetype, and harfbuzz to do ttf/otf text layout and rendering.
 
 * Alexander Sabourenkov's [fork](https://github.com/lxnt/ex-sdl-freetype-harfbuzz) of  
 Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstrates anti-aliased font rasterization rendering directly into 32bpp memory without intermediate FT_Bitmaps. NOTE: due to a HarfBuzz API change, use https://github.com/acarrico/ex-sdl-freetype-harfbuzz until the pending pull request is applied upstream.
