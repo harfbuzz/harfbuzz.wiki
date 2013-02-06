@@ -39,3 +39,4 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 * http://www.microsoft.com/typography/AboutFontsOverview.mspx
 * http://freetype.org/
 * mailing list thread subject: [HarfBuzz] Features, masks and glyph attribution.
+* mailing list thread subject: [HarfBuzz] How various HarfBuzz OpenType shapers word (sic)
