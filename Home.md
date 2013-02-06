@@ -25,12 +25,23 @@ The [old HarfBuzz tree](http://cgit.freedesktop.org/harfbuzz.old/), derived from
 
 To get a better idea of where HarfBuzz stands in the text rendering stack read Behdad Esfahbod's [State of Text Rendering](http://behdad.org/text/).
 
+## User Guide
+
+## User Examples
+
+* https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/
+* https://github.com/lxnt/ex-sdl-freetype-harfbuzz NOTE: due to API change, use https://github.com/acarrico/ex-sdl-freetype-harfbuzz until the pending pull request is applied upstream.
+
+## User Reference
+
+## Internals Guide
+
+## Internals Reference
+
 ## Documentation To Do List
 
 * [ICU - International Components for Unicode](http://site.icu-project.org/)
 * [Graphite](http://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_home&_sc=1) and http://projects.palaso.org/projects/graphitedev/wiki
-* https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/
-* https://github.com/lxnt/ex-sdl-freetype-harfbuzz https://github.com/acarrico/ex-sdl-freetype-harfbuzz
 * [API Design](http://lists.freedesktop.org/archives/harfbuzz/2009-August/000359.html)
 * http://cairographics.org/ http://cairographics.org/FAQ/#using_pango
 * http://www.pango.org/ http://developer.gnome.org/pango/stable/
