@@ -42,6 +42,9 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 
 ## Internals Reference
 
+## Glossary
+* [SFNT](http://en.wikipedia.org/wiki/SFNT) is a font file format used for PostScript, TrueType and OpenType fonts.
+
 ## Documentation To Do List
 
 * [ICU - International Components for Unicode](http://site.icu-project.org/)
