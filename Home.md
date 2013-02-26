@@ -44,6 +44,7 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 
 ## Glossary
 * [SFNT](http://en.wikipedia.org/wiki/SFNT) is a font file format used for PostScript, TrueType and OpenType fonts.
+* [Uniscribe](http://en.wikipedia.org/wiki/Uniscribe) is the Microsoft Windows implementation of complex text layout.
 
 ## Documentation To Do List
 
