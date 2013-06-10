@@ -61,3 +61,4 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 * mailing list thread subject: [HarfBuzz] How various HarfBuzz OpenType shapers word (sic)
 * [Robust Vertical Text Layout](http://unicode.org/notes/tn22/RobustVerticalLayout.pdf)
 * http://unifont.org/
+* 04/19/2013 02:03 PM [HarfBuzz] Fwd: [Announce] New unhinted fonts added (https://code.google.com/p/noto/)
