@@ -54,11 +54,11 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 * http://cairographics.org/ http://cairographics.org/FAQ/#using_pango
 * http://www.pango.org/ http://developer.gnome.org/pango/stable/
 * [notes about text processing in Mapnik](http://mapnik.org/news/2012/07/02/gsoc2012-status3/)
-* mailing list thread subject: [HarfBuzz] Intro to HarfBuzz
+* mailing list thread subject: [HarfBuzz] [Intro to HarfBuzz](http://lists.freedesktop.org/archives/harfbuzz/2010-August/000778.html)
 * http://www.microsoft.com/typography/AboutFontsOverview.mspx
 * http://freetype.org/
-* mailing list thread subject: [HarfBuzz] Features, masks and glyph attribution.
-* mailing list thread subject: [HarfBuzz] How various HarfBuzz OpenType shapers word (sic)
+* mailing list thread subject: [HarfBuzz] [Features, masks and glyph attribution.](http://lists.freedesktop.org/archives/harfbuzz/2013-January/002879.html)
+* mailing list thread subject: [HarfBuzz] [How various HarfBuzz OpenType shapers word (sic)](http://lists.freedesktop.org/archives/harfbuzz/2012-December/002806.html)
 * [Robust Vertical Text Layout](http://unicode.org/notes/tn22/RobustVerticalLayout.pdf)
 * http://unifont.org/
 * 04/19/2013 02:03 PM [HarfBuzz] Fwd: [Announce] New unhinted fonts added (https://code.google.com/p/noto/)
