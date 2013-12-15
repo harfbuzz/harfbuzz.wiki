@@ -5,7 +5,7 @@ Welcome to the harfbuzz wiki!
 ![HarfBuzz](http://www.freedesktop.org/wiki/Software/HarfBuzz/HarfBuzz.png)
 
 ## Community and Development
-* [Homepage](http://harfbuzz.org](http://harfbuzz.org/)
+* [Homepage](http://harfbuzz.org/)
 * [Download](http://www.freedesktop.org/software/harfbuzz/release/). The API is not expected to change incompatibly, but we cannot guarantee that until HarfBuzz 1.0.0 is released.
 * [Canonical source code repository](http://cgit.freedesktop.org/harfbuzz/). Also available at [github](https://github.com/behdad/harfbuzz).
 * [Mailing List](http://freedesktop.org/mailman/listinfo/harfbuzz/). Both development and user support discussion. [Archives](http://lists.freedesktop.org/archives/harfbuzz).
