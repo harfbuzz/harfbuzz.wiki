@@ -32,7 +32,7 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 * Akita Noek's [example code](https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/) which uses SDL, cairo, freetype, and harfbuzz to do ttf/otf text layout and rendering.
 
 * Alexander Sabourenkov's [fork](https://github.com/lxnt/ex-sdl-freetype-harfbuzz) of 
-Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstrates anti-aliased font rasterization rendering directly into 32bpp memory without intermediate FT_Bitmaps. NOTE: due to a HarfBuzz API change, use https://github.com/acarrico/ex-sdl-freetype-harfbuzz until the pending pull request is applied upstream.
+Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstrates anti-aliased font rasterization rendering directly into 32bpp memory without intermediate FT_Bitmaps.
 
 * Look in the HarfBuzz [util](https://github.com/behdad/harfbuzz/tree/master/util) directory for the source code of the hb-shape, and hb-view utilities.
 
