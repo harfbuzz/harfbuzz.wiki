@@ -57,8 +57,8 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 * mailing list thread subject: [HarfBuzz] [Intro to HarfBuzz](http://lists.freedesktop.org/archives/harfbuzz/2010-August/000778.html)
 * http://www.microsoft.com/typography/AboutFontsOverview.mspx
 * http://freetype.org/
-* mailing list thread subject: [HarfBuzz] [Features, masks and glyph attribution.](http://lists.freedesktop.org/archives/harfbuzz/2013-January/002879.html)
-* mailing list thread subject: [HarfBuzz] [How various HarfBuzz OpenType shapers word (sic)](http://lists.freedesktop.org/archives/harfbuzz/2012-December/002806.html)
+* mailing list thread subject: [HarfBuzz] [Features, masks and glyph attribution.](http://lists.freedesktop.org/archives/harfbuzz/2013-January/002863.html)
+* mailing list thread subject: [HarfBuzz] [How various HarfBuzz OpenType shapers word (sic)](http://lists.freedesktop.org/archives/harfbuzz/2012-December/002790.html)
 * [Robust Vertical Text Layout](http://unicode.org/notes/tn22/RobustVerticalLayout.pdf)
 * http://unifont.org/
 * 04/19/2013 02:03 PM [HarfBuzz] Fwd: [Announce] New unhinted fonts added (https://code.google.com/p/noto/)
