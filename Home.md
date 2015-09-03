@@ -36,6 +36,8 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 
 * Look in the HarfBuzz [util](https://github.com/behdad/harfbuzz/tree/master/util) directory for the source code of the hb-shape, and hb-view utilities.
 
+* [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial)
+
 ## User Reference
 
 ## Internals Guide
