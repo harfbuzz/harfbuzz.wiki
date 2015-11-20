@@ -18,6 +18,8 @@ Welcome to the harfbuzz wiki!
 ## History
 
 The current HarfBuzz tree, also known as harfbuzz-ng, is under active development and is what is used in latest versions of Firefox, GNOME, ChromeOS, Chrome, LibreOffice, XeTeX, Android, PlayStation 4, and KDE among other places.
+[Java](https://bugs.openjdk.java.net/browse/JDK-8064530) is also on
+the process of being ported to HarfBuzz.
 
 The [old HarfBuzz tree](http://cgit.freedesktop.org/harfbuzz.old/), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is not actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
 
