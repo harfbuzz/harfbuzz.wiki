@@ -38,7 +38,7 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 
 * Look in the HarfBuzz [util](https://github.com/behdad/harfbuzz/tree/master/util) directory for the source code of the hb-shape, and hb-view utilities.
 
-* [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial)
+* [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial), along with the [walkthough accompanying that](http://booki.flossmanuals.net/text-layout-with-harfbuzz/_draft/_v/1.0/hello-world-example-walkthrough/).
 
 ## User Reference
 
