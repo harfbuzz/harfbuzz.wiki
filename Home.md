@@ -40,6 +40,8 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 
 * [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial), along with the [walkthough accompanying that](http://booki.flossmanuals.net/text-layout-with-harfbuzz/_draft/_v/1.0/hello-world-example-walkthrough/).
 
+* [harfbuzz-example](https://github.com/tangrams/harfbuzz-example), using Freetype, OpenGL and GLFW.
+
 ## User Reference
 
 ## Internals Guide
