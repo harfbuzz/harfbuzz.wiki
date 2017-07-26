@@ -32,7 +32,7 @@ These are steps Behdad goes through for a harfbuzz release and will be merged ha
 
 
 ## MING32
-```
+```bash
 #!/bin/bash
 
 target=i686-w64-mingw32
@@ -58,7 +58,7 @@ export PATH=/home/behdad/.local/$target/bin:$PATH
 ```
 
 ## UPDATE.sh
-```
+```bash
 #!/bin/bash
 
 v=$1
