@@ -1,4 +1,4 @@
-These are steps Behdad goes through for a harfbuzz release and will be merged harfbuzz repo itself, hopefully, once it is cleaned up.
+These are steps Behdad goes through for a harfbuzz release and will be merged to harfbuzz repo itself on RELEASE.md, hopefully, once it is cleaned up.
 
 1. Open gitk and review changes since last release.
    * Document them in NEWS,  All API and API semantic changes should be clearly
