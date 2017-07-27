@@ -1,4 +1,4 @@
-These are steps Behdad goes through for a harfbuzz release and will be merged to harfbuzz repo itself on RELEASE.md, hopefully, once it is cleaned up.
+These are steps Behdad goes through for a harfbuzz release and will be merged to harfbuzz repository itself on RELEASE.md, hopefully, once it is cleaned up.
 
 1. Open gitk and review changes since last release.
    * Document them in NEWS,  All API and API semantic changes should be clearly
@@ -15,9 +15,10 @@ These are steps Behdad goes through for a harfbuzz release and will be merged to
    is simply the release number.  Eg. "1.4.7"
 8. Tag the release and sign it: Eg. "git tag -s 1.4.7 -m 1.4.7".  Enter your GPG password.
 9. Build win32 bundle.
-   1. Run ./MING32 script (available below) to config harfbuzz with mingw
-   2. make
-   3. ./UPDATE.sh (available below)
+   1. Put contents of [this](https://drive.google.com/open?id=0B3_fQkxDZZXXbWltRGd5bjVrUDQ) on your `~/.local/i686-w64-mingw32`
+   2. Run `./MING32 --with-uniscribe` script (available below) to config harfbuzz with mingw
+   3. make
+   4. `./UPDATE.sh` (available below)
 10. Copy all artefacts to users.freedesktop.org and move them into `/srv/www.freedesktop.org/www/software/harfbuzz/release`
     There should be four files.  Eg.:
  ```
