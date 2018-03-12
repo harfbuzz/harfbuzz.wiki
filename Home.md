@@ -26,10 +26,6 @@ The [old HarfBuzz tree](http://cgit.freedesktop.org/harfbuzz.old/), derived from
 
 To get a better idea of where HarfBuzz stands in the text rendering stack read Behdad Esfahbod's [State of Text Rendering](http://behdad.org/text/).
 
-## User Guide
-
-https://behdad.github.io/harfbuzz/
-
 ## User Examples
 
 * Akita Noek's [example code](https://github.com/anoek/ex-sdl-cairo-freetype-harfbuzz/) which uses SDL, cairo, freetype, and harfbuzz to do ttf/otf text layout and rendering.
