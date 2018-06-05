@@ -54,6 +54,7 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 * [ICU - International Components for Unicode](http://site.icu-project.org/)
 * [Graphite](http://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_home&_sc=1) and http://projects.palaso.org/projects/graphitedev/wiki
 * [API Design](http://lists.freedesktop.org/archives/harfbuzz/2009-August/000359.html)
+* [Reflections on Building the HarfBuzz Indic Shaper](https://docs.google.com/document/d/1wMPwVNBvsIriamcyBO5aNs7Cdr8lmbwLJ8GmZBAswF4/edit)
 * http://cairographics.org/ http://cairographics.org/FAQ/#using_pango
 * http://www.pango.org/ http://developer.gnome.org/pango/stable/
 * [notes about text processing in Mapnik](http://mapnik.org/news/2012/07/02/gsoc2012-status3/)
