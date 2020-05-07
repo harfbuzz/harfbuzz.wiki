@@ -2,19 +2,16 @@ Welcome to the harfbuzz wiki!
 
 # HarfBuzz is a text shaping library.
 
-![HarfBuzz](http://www.freedesktop.org/wiki/Software/HarfBuzz/HarfBuzz.png)
+![HarfBuzz](https://harfbuzz.github.io/HarfBuzz.png)
 
 ## Community and Development
-* [Documentation](https://harfbuzz.github.io)
-* [Homepage](http://harfbuzz.org/)
-* [Download](http://www.freedesktop.org/software/harfbuzz/release/).
-* [Canonical source code repository](http://cgit.freedesktop.org/harfbuzz/). Also available at [github](https://github.com/behdad/harfbuzz).
+* [Documentation and homepage](https://harfbuzz.github.io).
+* [Download](https://github.com/harfbuzz/harfbuzz/releases).
+* [Canonical source code repository](https://github.com/behdad/harfbuzz).
 * [Mailing List](http://freedesktop.org/mailman/listinfo/harfbuzz/). Both development and user support discussion. [Archives](http://lists.freedesktop.org/archives/harfbuzz).
 * Some of the developers frequent the #harfbuzz channel on the [freenode IRC server](http://freenode.net/).
-* To report bugs or submit patches, you can either use [bugzilla](https://bugs.freedesktop.org/enter_bug.cgi?product=HarfBuzz), or the mailing list. Bugzilla is preferred, since we can track the issue until it's fixed.
+* To report bugs or submit patches, you can use GitHub [issues](https://github.com/harfbuzz/harfbuzz/issues) and [pull requests](https://github.com/harfbuzz/harfbuzz/pulls).
 * [License information](https://github.com/behdad/harfbuzz/blob/master/COPYING).
-* See past and upcoming [Hackfests](http://www.freedesktop.org/wiki/Software/HarfBuzz/Hackfests).
-* Documentation is currently in the [github wiki](https://github.com/behdad/harfbuzz/wiki/Home/). Please contribute!
 
 ## History
 
@@ -33,9 +30,9 @@ To get a better idea of where HarfBuzz stands in the text rendering stack read B
 * Alexander Sabourenkov's [fork](https://github.com/lxnt/ex-sdl-freetype-harfbuzz) of 
 Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstrates anti-aliased font rasterization rendering directly into 32bpp memory without intermediate FT_Bitmaps.
 
-* Look in the HarfBuzz [util](https://github.com/behdad/harfbuzz/tree/master/util) directory for the source code of the hb-shape, and hb-view utilities.
+* Look in the HarfBuzz [util](https://github.com/harfbuzz/harfbuzz/tree/master/util) directory for the source code of the hb-shape, and hb-view utilities.
 
-* [harfbuzz-tutorial](https://github.com/behdad/harfbuzz-tutorial), along with the [walkthough accompanying that](http://booki.flossmanuals.net/text-layout-with-harfbuzz/_draft/_v/1.0/hello-world-example-walkthrough/).
+* [harfbuzz-tutorial](https://github.com/harfbuzz/harfbuzz-tutorial), along with the [walk-though accompanying that](http://booki.flossmanuals.net/text-layout-with-harfbuzz/_draft/_v/1.0/hello-world-example-walkthrough/).
 
 * [harfbuzz-example](https://github.com/tangrams/harfbuzz-example), using Freetype, OpenGL and GLFW.
 
