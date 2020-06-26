@@ -15,12 +15,11 @@ Welcome to the harfbuzz wiki!
 
 ## History
 
-The current HarfBuzz tree, also known as harfbuzz-ng, is under active development and is what is used in latest versions of Firefox, GNOME, ChromeOS, Chrome, LibreOffice, XeTeX, Android, PlayStation 4, KDE, [Java](https://bugs.openjdk.java.net/browse/JDK-8064530), [Emacs](https://lists.gnu.org/archive/html/emacs-devel/2019-06/msg00123.html) and [Unreal Engine](https://docs.unrealengine.com/en-US/Support/Builds/ReleaseNotes/4_16/index.html) among other places.
+HarfBuzz is a text shaping engine.  It primarily supports [OpenType](http://www.microsoft.com/typography/otspec/), but also [Apple Advanced Typography](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html).
 
-The [old HarfBuzz tree](http://cgit.freedesktop.org/harfbuzz.old/), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is not actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
+The current HarfBuzz tree, also known as harfbuzz-ng, is under active development and is what is used in latest versions of Firefox, GNOME, Chrome OS, Chrome, LibreOffice, XeTeX, Android, PlayStation, KDE, Qt, GTK+, [Java](https://bugs.openjdk.java.net/browse/JDK-8064530), [Emacs](https://lists.gnu.org/archive/html/emacs-devel/2019-06/msg00123.html) and [Unreal Engine](https://docs.unrealengine.com/en-US/Support/Builds/ReleaseNotes/4_16/index.html) among many other places.
 
-HarfBuzz is a text shaping engine.  It primarily supports [[OpenType|http://www.microsoft.com/typography/otspec/]], but also [[Apple Advanced Typography|https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html]].
-HarfBuzz is used in Android, Chrome, ChromeOS, Firefox, GNOME, GTK+, KDE, LibreOffice, OpenJDK, PlayStation, Qt, XeTeX, and other places.
+The [old HarfBuzz tree](http://github.com/harfbuzz/harfbuzz-old), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is not actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
 
 ## Download
 
