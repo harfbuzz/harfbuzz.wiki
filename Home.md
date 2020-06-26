@@ -1,9 +1,6 @@
-Welcome to the harfbuzz wiki!
-
-# HarfBuzz is a text shaping library.
+# HarfBuzz, text shaping library
 
 ![HarfBuzz](https://harfbuzz.github.io/HarfBuzz.png)
-
 
 HarfBuzz is a text shaping engine.  It primarily supports [OpenType](http://www.microsoft.com/typography/otspec/), but also [Apple Advanced Typography](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html).
 
