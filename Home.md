@@ -62,7 +62,7 @@ You can monitor various aspects of the project using the following online servic
 
 ## ICU LayoutEngine
 
-If your application uses ICU LayoutEngine library, there is a replacement library called _icu-le-hb_ [here](https://github.com/behdad/icu-le-hb) that uses HarfBuzz to provide the ICU [[LayoutEngine|LayoutEngine]] API.  The C++ API is not ABI compatible, but the C API is.  This library has not been tested seriously.  If you use it, please report your experience to the mailing list. 
+If your application uses ICU LayoutEngine library, there is a replacement library called _icu-le-hb_ [here](https://github.com/harfbuzz/icu-le-hb) that uses HarfBuzz to provide the ICU LayoutEngine API.  The C++ API is not ABI compatible, but the C API is.  This library has not been tested seriously.  If you use it, please report your experience to the mailing list. 
 
 If you use ICU ParagraphLayout (aka layoutex, aka libiculx), you need to build that against icu-le-hb.  See [here](http://bugs.icu-project.org/trac/ticket/11023) for instructions.
 
