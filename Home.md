@@ -24,7 +24,7 @@ HarfBuzz is used in Android, Chrome, ChromeOS, Firefox, GNOME, GTK+, KDE, LibreO
 
 ## Download
 
-For tarball releases of HarfBuzz, look [here](https://github.com/harfbuzz/harfbuzz/releases).  At the same place you will also find Win32 binary bundles that include libharfbuzz DLL, hb-view.exe, hb-shape.exe, and all dependencies. 
+For tarball releases of HarfBuzz, look [here](https://github.com/harfbuzz/harfbuzz/releases).  At the same place you will also find Win32 binary bundles that include libharfbuzz DLL, hb-shape.exe, and all dependencies. 
 
 The canonical source tree is available on [github](https://github.com/harfbuzz/harfbuzz).
 
