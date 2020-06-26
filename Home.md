@@ -4,6 +4,25 @@ Welcome to the harfbuzz wiki!
 
 ![HarfBuzz](https://harfbuzz.github.io/HarfBuzz.png)
 
+
+HarfBuzz is a text shaping engine.  It primarily supports [OpenType](http://www.microsoft.com/typography/otspec/), but also [Apple Advanced Typography](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html).
+
+The current HarfBuzz tree, also known as harfbuzz-ng, is under active development and is what is used in latest versions of Firefox, GNOME, Chrome OS, Chrome, LibreOffice, XeTeX, Android, PlayStation, KDE, Qt, GTK+, [Java](https://bugs.openjdk.java.net/browse/JDK-8064530), [Emacs](https://lists.gnu.org/archive/html/emacs-devel/2019-06/msg00123.html) and [Unreal Engine](https://docs.unrealengine.com/en-US/Support/Builds/ReleaseNotes/4_16/index.html) among many other places.
+
+The [old HarfBuzz tree](http://github.com/harfbuzz/harfbuzz-old), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is not actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
+
+For tarball releases of HarfBuzz, look [here](https://github.com/harfbuzz/harfbuzz/releases).  At the same place you will also find Win32 binary bundles that include libharfbuzz DLL, hb-shape.exe, and all dependencies.
+
+If you are not sure whether Pango or HarfBuzz is right for you, read [this](http://mces.blogspot.in/2009/11/pango-vs-harfbuzz.html).
+
+## API/ABI guarantee
+
+The API that comes with _hb.h_ will not change incompatibly. Other, peripheral, headers are more likely to go through minor modifications, but again, we do our best to never change API in an incompatible way.  We will never break the ABI.
+
+## Building
+
+See the [build instructions](https://github.com/harfbuzz/harfbuzz/blob/master/BUILD.md).
+
 ## Community and Development
 * [Documentation and homepage](https://harfbuzz.github.io).
 * [Download](https://github.com/harfbuzz/harfbuzz/releases).
@@ -12,26 +31,6 @@ Welcome to the harfbuzz wiki!
 * Some of the developers frequent the #harfbuzz channel on the [freenode IRC server](http://freenode.net/).
 * To report bugs or submit patches, you can use GitHub [issues](https://github.com/harfbuzz/harfbuzz/issues) and [pull requests](https://github.com/harfbuzz/harfbuzz/pulls).
 * [License information](https://github.com/behdad/harfbuzz/blob/master/COPYING).
-
-## History
-
-HarfBuzz is a text shaping engine.  It primarily supports [OpenType](http://www.microsoft.com/typography/otspec/), but also [Apple Advanced Typography](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html).
-
-The current HarfBuzz tree, also known as harfbuzz-ng, is under active development and is what is used in latest versions of Firefox, GNOME, Chrome OS, Chrome, LibreOffice, XeTeX, Android, PlayStation, KDE, Qt, GTK+, [Java](https://bugs.openjdk.java.net/browse/JDK-8064530), [Emacs](https://lists.gnu.org/archive/html/emacs-devel/2019-06/msg00123.html) and [Unreal Engine](https://docs.unrealengine.com/en-US/Support/Builds/ReleaseNotes/4_16/index.html) among many other places.
-
-The [old HarfBuzz tree](http://github.com/harfbuzz/harfbuzz-old), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is not actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
-
-## Download
-
-For tarball releases of HarfBuzz, look [here](https://github.com/harfbuzz/harfbuzz/releases).  At the same place you will also find Win32 binary bundles that include libharfbuzz DLL, hb-shape.exe, and all dependencies.
-
-The API that comes with _hb.h_ will not change incompatibly. Other, peripheral, headers are more likely to go through minor modifications, but again, we do our best to never change API in an incompatible way.  We will never break the ABI.
-
-If you are not sure whether Pango or HarfBuzz is right for you, read [this](http://mces.blogspot.in/2009/11/pango-vs-harfbuzz.html).
-
-## Building
-
-See the [build instructions](https://github.com/harfbuzz/harfbuzz/blob/master/BUILD.md).
 
 ## Development
 
