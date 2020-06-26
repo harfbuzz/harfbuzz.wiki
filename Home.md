@@ -1,12 +1,12 @@
-# HarfBuzz, text shaping library
+# HarfBuzz, the text shaping library
 
 ![HarfBuzz](https://harfbuzz.github.io/HarfBuzz.png)
 
-HarfBuzz is a text shaping engine.  It primarily supports [OpenType](http://www.microsoft.com/typography/otspec/), but also [Apple Advanced Typography](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html).
+HarfBuzz is a text shaping engine. It primarily supports [OpenType](http://www.microsoft.com/typography/otspec/), but also [Apple Advanced Typography](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html).
 
-The current HarfBuzz tree, also known as harfbuzz-ng, is under active development and is what is directly used in Firefox, Chrome, LibreOffice, XeTeX, Android, PlayStation, Qt/KDE, GTK+/Gnome, Java, Emacs and Unreal Engine among many other places indirectly.
+The current HarfBuzz tree, used to be also known as harfbuzz-ng, is under active development and is what is directly used in Firefox, Chrome, LibreOffice, XeTeX, Android, PlayStation, Qt/KDE, GTK+/Gnome, Java, Emacs and Unreal Engine among many other places indirectly.
 
-The [old HarfBuzz tree](http://github.com/harfbuzz/harfbuzz-old), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is not actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
+The [old HarfBuzz tree](http://github.com/harfbuzz/harfbuzz-old), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is *not* actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
 
 For tarball releases of HarfBuzz, look [here](https://github.com/harfbuzz/harfbuzz/releases).  At the same place you will also find Win32 binary bundles that include libharfbuzz DLL, hb-shape.exe, and all dependencies.
 
@@ -14,7 +14,7 @@ If you are not sure whether Pango or HarfBuzz is right for you, read [this](http
 
 ## API/ABI guarantee
 
-The API that comes with _hb.h_ will not change incompatibly. Other, peripheral, headers are more likely to go through minor modifications, but again, we do our best to never change API in an incompatible way.  We will never break the ABI.
+The API that comes with `hb.h` will *not* change incompatibly. Other, peripheral, headers are more likely to go through minor modifications, but again, we do our best to never change API in an incompatible way.  We will *never* break the ABI.
 
 ## Building
 
@@ -32,14 +32,11 @@ See the [build instructions](https://github.com/harfbuzz/harfbuzz/blob/master/BU
 ## Development
 
 To get a better idea of where HarfBuzz stands in the text rendering stack you may want to read [State of Text Rendering](http://behdad.org/text/), though, that document is many years old.  Here are a few presentation slides about HarfBuzz at the Internationalization and Unicode Conference over the years:
+* November 2014, [Unicode, OpenType, and HarfBuzz: Closing the Circle](http://goo.gl/FSIQuC),
+* October 2012, [HarfBuzz, The Free and Open Text Shaping Engine](http://goo.gl/2wSRu),
+* October 2009, [HarfBuzz: the Free and Open Shaping Engine](http://behdad.org/download/Presentations/slippy/harfbuzz_slides.pdf).
 
-   * November 2014, [Unicode, OpenType, and HarfBuzz: Closing the Circle](http://goo.gl/FSIQuC),
-
-   * October 2012, [HarfBuzz, The Free and Open Text Shaping Engine](http://goo.gl/2wSRu),
-
-   * October 2009, [HarfBuzz: the Free and Open Shaping Engine](http://behdad.org/download/Presentations/slippy/harfbuzz_slides.pdf).
-
-Both development and user support discussion around HarfBuzz happens on the [harfbuzz at lists freedesktop org](http://freedesktop.org/mailman/listinfo/harfbuzz/) mailing list.  Some of the developers frequent the #harfbuzz channel on freenode IRC server.  If you write to the mailing list, you are guaranteed to get an answer.  The same is not necessarily true about the IRC channel, or if you write to individual developers.  Feel free to write to the list to tell us how you are using HarfBuzz, or how well it has been suiting your project's needs. 
+Both development and user support discussion around HarfBuzz happens on the [issue tracker](https://github.com/harfbuzz/harfbuzz/issues). Some old discussions can be found on the [harfbuzz at lists freedesktop org](http://freedesktop.org/mailman/listinfo/harfbuzz/) mailing list.  Some of the developers frequent the #harfbuzz channel on freenode IRC server.  If you write to the mailing list, you should get an answer, though the issue tracker is preferable.  The same is not necessarily true about the IRC channel, or if you write to individual developers.  Feel free to write to the list to tell us how you are using HarfBuzz, or how well it has been suiting your project's needs. 
 
 To report bugs or submit patches please use [github](https://github.com/harfbuzz/harfbuzz/) issues and pull-requests.
 
@@ -47,10 +44,10 @@ For a comparison of old vs new HarfBuzz memory consumption see [this](http://goo
 
 You can monitor various aspects of the project using the following online services: 
 
-   * The code is replicated on [[GitHub|https://github.com/behdad/harfbuzz]]; pull requests are responded to, 
-   * With each commit, all tests are run on [[Travis CI|https://travis-ci.org/behdad/harfbuzz/builds]], 
-   * Public API / ABI changes are tracked across releases on [[ABI Tracker|http://abi-laboratory.pro/tracker/timeline/harfbuzz/]], 
-   * Extensive testing dashboard run by Jonathan Kew [[here|http://ec2-54-226-13-158.compute-1.amazonaws.com/index.html]],
+* The code is replicated on [GitHub](https://github.com/harfbuzz/harfbuzz); pull requests are responded to, 
+* With each commit, all tests are run on [Travis CI](https://travis-ci.org/harfbuzz/harfbuzz/builds), 
+* Public API / ABI changes are tracked across releases on [ABI Tracker](http://abi-laboratory.pro/tracker/timeline/harfbuzz/), 
+* Extensive testing dashboard run by Jonathan Kew [here](http://ec2-54-226-13-158.compute-1.amazonaws.com/index.html),
 
 ## Hackfests
 
