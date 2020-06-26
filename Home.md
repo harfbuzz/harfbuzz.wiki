@@ -23,9 +23,7 @@ The [old HarfBuzz tree](http://github.com/harfbuzz/harfbuzz-old), derived from [
 
 ## Download
 
-For tarball releases of HarfBuzz, look [here](https://github.com/harfbuzz/harfbuzz/releases).  At the same place you will also find Win32 binary bundles that include libharfbuzz DLL, hb-shape.exe, and all dependencies. 
-
-The canonical source tree is available on [github](https://github.com/harfbuzz/harfbuzz).
+For tarball releases of HarfBuzz, look [here](https://github.com/harfbuzz/harfbuzz/releases).  At the same place you will also find Win32 binary bundles that include libharfbuzz DLL, hb-shape.exe, and all dependencies.
 
 The API that comes with _hb.h_ will not change incompatibly. Other, peripheral, headers are more likely to go through minor modifications, but again, we do our best to never change API in an incompatible way.  We will never break the ABI.
 
