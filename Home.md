@@ -46,7 +46,7 @@ To get a better idea of where HarfBuzz stands in the text rendering stack you ma
 
    * October 2009, [HarfBuzz: the Free and Open Shaping Engine](http://behdad.org/download/Presentations/slippy/harfbuzz_slides.pdf).
 
-Both development and user support discussion around HarfBuzz happens on the [harfbuzz at lists freedesktop org](http://freedesktop.org/mailman/listinfo/harfbuzz/) mailing list.  Some of the developers frequent the #harfbuzz channel on freenode IRC server.  If you write to the mailing list, you are guaranteed to get an answer.  The same is not necessarily true about the IRC channel, or if you write to individual developers.  Feel free to write to the list to tell us how you are using [[HarfBuzz|HarfBuzz]], or how well it has been suiting your project's needs. 
+Both development and user support discussion around HarfBuzz happens on the [harfbuzz at lists freedesktop org](http://freedesktop.org/mailman/listinfo/harfbuzz/) mailing list.  Some of the developers frequent the #harfbuzz channel on freenode IRC server.  If you write to the mailing list, you are guaranteed to get an answer.  The same is not necessarily true about the IRC channel, or if you write to individual developers.  Feel free to write to the list to tell us how you are using HarfBuzz, or how well it has been suiting your project's needs. 
 
 To report bugs or submit patches please use [github](https://github.com/harfbuzz/harfbuzz/) issues and pull-requests.
 
