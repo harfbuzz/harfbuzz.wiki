@@ -4,7 +4,7 @@
 
 HarfBuzz is a text shaping engine. It primarily supports [OpenType](http://www.microsoft.com/typography/otspec/), but also [Apple Advanced Typography](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html).
 
-The current HarfBuzz tree, used to be also known as harfbuzz-ng, is under active development and is what is directly used in Firefox, Chrome, LibreOffice, XeTeX, Android, PlayStation, Qt/KDE, GTK+/Gnome, Java, Emacs and Unreal Engine among many other places indirectly.
+The current HarfBuzz tree, used to be also known as harfbuzz-ng, is under active development and is what is directly used in Firefox, Chrome, LibreOffice, XeTeX, Android, PlayStation, Qt/KDE, GTK+/Gnome, Java, Emacs and Unreal Engine among many other places directly or indirectly.
 
 The [old HarfBuzz tree](http://github.com/harfbuzz/harfbuzz-old), derived from [FreeType](http://freetype.org/), [Pango](http://pango.org/), and [Qt](http://www.trolltech.com/) is *not* actively developed or maintained, and is buggy. All users are encouraged to switch over to the new HarfBuzz. There are no release tarballs of old HarfBuzz whatsoever.
 
@@ -21,7 +21,7 @@ The API that comes with `hb.h` will *not* change incompatibly. Other, peripheral
 See the [build instructions](https://github.com/harfbuzz/harfbuzz/blob/master/BUILD.md).
 
 ## Community and Development
-* [Documentation and homepage](https://harfbuzz.github.io).
+* [Documentation](https://harfbuzz.github.io).
 * [Download](https://github.com/harfbuzz/harfbuzz/releases).
 * [Canonical source code repository](https://github.com/behdad/harfbuzz).
 * [Mailing List](http://freedesktop.org/mailman/listinfo/harfbuzz/). Both development and user support discussion. [Archives](http://lists.freedesktop.org/archives/harfbuzz).
