@@ -49,6 +49,14 @@ You can monitor various aspects of the project using the following online servic
 * Public API / ABI changes are tracked across releases on [ABI Tracker](http://abi-laboratory.pro/tracker/timeline/harfbuzz/), 
 * Extensive testing dashboard run by Jonathan Kew [here](http://ec2-54-226-13-158.compute-1.amazonaws.com/index.html),
 
+## History
+
+[[HarfBuzz|Software/HarfBuzz]] (حرف‌باز) is _my_ (Behdad Esfahbod) Persian translation of "[[OpenType|http://www.microsoft.com/typography/otspec/]]", transliterated using the Latin script. It sports a second meaning, but that ain't translatable. 
+
+Background: Originally there was this font format called TrueType.  People and companies started calling their type engines all things ending in Type: FreeType, CoolType, ClearType, etc.  And then came OpenType, which is the successor of TrueType.  So, for my OpenType implementation, I decided to stick with the concept but use the Persian translation.  Which is fitting given that Persian is written in the Arabic script, and OpenType is an extension of TrueType that adds support for complex script rendering, and HarfBuzz is an implementation of OpenType complex text shaping.
+
+[More on the Wikipedia entry for HarfBuzz](https://en.wikipedia.org/wiki/HarfBuzz)
+
 ## Hackfests
 
 Major HarfBuzz development, specially the South / South-East Asian shaper, has happened in HarfBuzz Hackfests, intense week-long pair-programming hackathons between Behdad Esfahbod and Jonathan Kew.  We have found that these intense hacking events are a very productive way to develop HarfBuzz, and as such looking to continue them.  Here's a timeline: 
