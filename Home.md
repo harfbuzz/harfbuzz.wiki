@@ -96,6 +96,12 @@ Akita Noek's example. This version does not use Cairo, glib or ICU. It demonstra
 
 * [harfbuzz-example](https://github.com/tangrams/harfbuzz-example), using Freetype, OpenGL and GLFW.
 
+* [harfbuzz.js demo](harfbuzz.github.io/harfbuzzjs/], how to use [harfbuzz.js](harfbuzz.github.io/harfbuzzjs/)
+
+* [crowbar](http://corvelsoftware.co.uk/crowbar/), how harfbuzz shapes step by step, [source](https://github.com/simoncozens/crowbar/)
+
+* [Rana Kufi](https://alif-type.github.io/rana-kufi/)
+
 ## User Reference
 
 ## Internals Guide
