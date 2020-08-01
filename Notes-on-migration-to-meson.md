@@ -31,7 +31,10 @@ Examples of meson built harfbuzz packages,
 * https://git.alpinelinux.org/aports/tree/main/harfbuzz
   (Note: `gtk_docs` option is renamed to `docs` before the first and that isn't reflected on Alpine port)
   ([abuild-meson source](https://git.alpinelinux.org/aports/tree/main/meson/abuild-meson))
-* https://github.com/ataraxialinux/ataraxia/blob/master/packages/harfbuzz/KagamiBuild
+* https://github.com/openbsd/ports/blob/master/devel/harfbuzz/Makefile
 * https://github.com/msys2/MINGW-packages/blob/master/mingw-w64-harfbuzz/PKGBUILD
 * https://github.com/Homebrew/homebrew-core/pull/58676
+* https://github.com/ataraxialinux/ataraxia/blob/master/packages/harfbuzz/KagamiBuild
+* https://github.com/KaOSx/main/blob/master/harfbuzz/PKGBUILD
+* https://github.com/CarbsLinux/repository/blob/master/extra/harfbuzz-icu/build
 * (feel free to add your distribution's source link here)
