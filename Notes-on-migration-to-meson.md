@@ -27,9 +27,9 @@ and follow other best practices of packaging a meson project.
 
 Examples of meson built harfbuzz packages,
 * https://git.archlinux.org/svntogit/packages.git/tree/trunk?h=packages/harfbuzz
-  Which uses https://git.archlinux.org/svntogit/packages.git/tree/trunk/arch-meson?h=packages/meson
+  ([arch-meson source](https://git.archlinux.org/svntogit/packages.git/tree/trunk/arch-meson?h=packages/meson))
 * https://git.alpinelinux.org/aports/tree/main/harfbuzz
-  Which uses https://git.alpinelinux.org/aports/tree/main/meson/abuild-meson
+  ([abuild-meson source](https://git.alpinelinux.org/aports/tree/main/meson/abuild-meson))
 * https://github.com/msys2/MINGW-packages/blob/master/mingw-w64-harfbuzz/PKGBUILD
 * https://github.com/Homebrew/homebrew-core/pull/58676
 * (feel free to add your distribution's source link here)
