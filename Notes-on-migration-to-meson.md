@@ -33,7 +33,7 @@ Examples of meson built harfbuzz packages,
   ([abuild-meson source](https://git.alpinelinux.org/aports/tree/main/meson/abuild-meson))
 * https://github.com/openbsd/ports/blob/master/devel/harfbuzz/Makefile
 * https://github.com/msys2/MINGW-packages/blob/master/mingw-w64-harfbuzz/PKGBUILD
-* https://github.com/Homebrew/homebrew-core/pull/58676
+* https://github.com/Homebrew/homebrew-core/blob/master/Formula/harfbuzz.rb
 * https://github.com/ataraxialinux/ataraxia/blob/master/packages/harfbuzz/KagamiBuild
 * https://github.com/KaOSx/main/blob/master/harfbuzz/PKGBUILD
 * https://github.com/CarbsLinux/repository/blob/master/extra/harfbuzz-icu/build
