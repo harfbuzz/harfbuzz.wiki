@@ -37,4 +37,5 @@ Examples of meson built harfbuzz packages,
 * https://github.com/ataraxialinux/ataraxia/blob/master/packages/harfbuzz/KagamiBuild
 * https://github.com/KaOSx/main/blob/master/harfbuzz/PKGBUILD
 * https://github.com/CarbsLinux/repository/blob/master/extra/harfbuzz-icu/build
+* http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/devel/harfbuzz/Makefile?rev=1.125&content-type=text/x-cvsweb-markup&only_with_tag=MAIN
 * (feel free to add your distribution's source link here)
