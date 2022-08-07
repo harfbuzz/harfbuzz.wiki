@@ -1,4 +1,4 @@
-# HwarfBuzz, the text shaping library
+# HarfBuzz, the text shaping library
 
 ![HarfBuzz](https://harfbuzz.github.io/HarfBuzz.png)
 
